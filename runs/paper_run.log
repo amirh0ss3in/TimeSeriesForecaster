@@ -1,11 +1,11 @@
-run started 2026-12-02 22:39:32 UTC (schedule), cached data: market-data-46701302288
+run started 2026-12-04 01:57:06 UTC (schedule), cached data: market-data-46987135767
 == update
-updated 286 coins (2 new: MEME MON); new days: 1283; latest daily candle: 2026-12-01 00:00
+updated 286 coins (0 new: -); new days: 572; latest daily candle: 2026-12-03 00:00
 == step
-2026-12-02: long BNB SOL TRX   short AAVE PEPE ZEC   (16.7% of capital each, at the 01:00 UTC close)
+2026-12-04: long DOGE ENA WLD   short BNB BTC TRX   (16.7% of capital each, at the 01:00 UTC close)
 coins today: AAVE ADA AVAX BNB BTC DOGE ENA ETH LINK LTC NEAR PEPE SOL SUI TAO TRX UNI WLD XRP ZEC
-booked maker 0.02%: 65 days, last 2026-12-01 -0.10%, total +25.22%
-booked taker 0.05%: 65 days, last 2026-12-01 -0.14%, total +22.95%
+booked maker 0.02%: 67 days, last 2026-12-03 -0.79%, total +25.54%
+booked taker 0.05%: 67 days, last 2026-12-03 -0.83%, total +23.19%
 log: runs/rank_paper.json  ->  http://localhost:8000/backtest.html?run=rank_paper
-run finished 2026-12-02 22:40:55 UTC
+run finished 2026-12-04 01:58:38 UTC
 telegram: sendMessage: HTTP 401: Unauthorized
