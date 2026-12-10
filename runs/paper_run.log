@@ -1,11 +1,11 @@
-run started 2026-12-09 12:38:33 UTC (schedule), cached data: market-data-48053332395
+run started 2026-12-10 15:18:02 UTC (schedule), cached data: market-data-48303660786
 == update
-updated 290 coins (2 new: IOTX SOMI); new days: 1750; latest daily candle: 2026-12-08 00:00
+updated 291 coins (1 new: UMA); new days: 1289; latest daily candle: 2026-12-09 00:00
 == step
-2026-12-09: long TRX UNI WLD   short ENA PEPE ZEC   (16.7% of capital each, at the 01:00 UTC close)
+2026-12-10: long ETH TRX WLD   short BTC ENA ZEC   (16.7% of capital each, at the 01:00 UTC close)
 coins today: AAVE ADA AVAX BNB BTC DOGE ENA ETH LINK LTC NEAR PEPE SOL SUI TAO TRX UNI WLD XRP ZEC
-booked maker 0.02%: 72 days, last 2026-12-08 +1.52%, total +24.53%
-booked taker 0.05%: 72 days, last 2026-12-08 +1.49%, total +21.99%
+booked maker 0.02%: 73 days, last 2026-12-09 +2.02%, total +26.55%
+booked taker 0.05%: 73 days, last 2026-12-09 +1.98%, total +23.97%
 log: runs/rank_paper.json  ->  http://localhost:8000/backtest.html?run=rank_paper
-run finished 2026-12-09 12:40:05 UTC
+run finished 2026-12-10 15:19:30 UTC
 telegram: sendMessage: HTTP 401: Unauthorized
