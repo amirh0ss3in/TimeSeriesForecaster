@@ -1,11 +1,11 @@
-run started 2027-01-01 08:05:05 UTC (schedule), cached data: market-data-52926867891
+run started 2027-01-02 07:40:14 UTC (schedule), cached data: market-data-53110666045
 == update
-updated 305 coins (0 new: -); new days: 305; latest daily candle: 2026-12-31 00:00
+updated 306 coins (1 new: BICO); new days: 1304; latest daily candle: 2027-01-01 00:00
 == step
-2027-01-01: long HYPE TRX ZEC   short EDEN NEAR TAO   (16.7% of capital each, at the 01:00 UTC close)
+2027-01-02: long HYPE STRK TRX   short DOGE NEAR TAO   (16.7% of capital each, at the 01:00 UTC close)
 coins today: ADA BNB BTC DOGE EDEN ENA ETH HYPE LINK LTC NEAR PEPE SOL STRK SUI TAO TRX UNI XRP ZEC
-booked maker 0.02%: 95 days, last 2026-12-31 -0.80%, total +21.16%
-booked taker 0.05%: 95 days, last 2026-12-31 -0.83%, total +17.92%
+booked maker 0.02%: 96 days, last 2027-01-01 +0.71%, total +21.87%
+booked taker 0.05%: 96 days, last 2027-01-01 +0.68%, total +18.60%
 log: runs/rank_paper.json  ->  http://localhost:8000/backtest.html?run=rank_paper
-run finished 2027-01-01 08:06:23 UTC
+run finished 2027-01-02 07:41:58 UTC
 telegram: sendMessage: HTTP 401: Unauthorized
